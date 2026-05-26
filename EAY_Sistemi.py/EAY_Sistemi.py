@@ -106,8 +106,8 @@ st.markdown("""
 # ==========================================
 # 🔑 ÜCRETSİZ BİLDİRİM VE TELEGRAM ENTEGRASYONU
 # ==========================================
-TELEGRAM_BOT_TOKEN = "8664547782:AAFTEnzi9_JNwPAzrAhiKzGZRjHO7R1XMko"
-TELEGRAM_CHAT_ID = "1287306738"
+TELEGRAM_BOT_TOKEN = "Kendi tokeninizi girin"
+TELEGRAM_CHAT_ID = "Bir chat id girin"
 
 def simulasyon_ucretsiz_bildirim_at(mesaj_metni):
     try:
